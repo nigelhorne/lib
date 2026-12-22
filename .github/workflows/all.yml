@@ -23,7 +23,7 @@ jobs:
       - name: Platform check
         run: uname -a
       - name: Setup perl
-        uses: shogo82148/actions-setup-perl@v1.44.2
+        uses: shogo82148/actions-setup-perl@v1.44.6
         with:
           perl-version: ${{ matrix.perl }}
       - name: perl -V
